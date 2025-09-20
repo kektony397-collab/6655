@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Digital Bike Speedometer",
+  "description": "A progressive web application that acts as a digital speedometer for bikes, featuring GPS speed tracking, distance measurement, a fuel tracker, and range estimation. All data is stored locally on your device.",
+  "requestFramePermissions": []
+}
